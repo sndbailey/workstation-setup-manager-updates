@@ -1,8 +1,8 @@
 {
-  "version": "5.1",
-  "build": "1.2",
-  "installer": "https://github.com/sndbailey/workstation-setup-manager-updates/releases/download/v5.1-build-1.2/WSM-Setup-5.1-Build-1.2.exe",
-  "sha256": "58F7C7B8DFD1116AFB0BE8F844C65B353591353ECBF899E4F34ECD020AE71970",
-  "notes": "WSM 5.1 Build 1.2 handles CCTK code 42 for AC Recovery and Deep Sleep as reported exceptions, preserves required verification, retries failed final cleanup, and saves deployment reports outside the staged deployment folder.",
-  "tag": "v5.1-build-1.2"
+    "version":  "5.1",
+    "build":  "1.4",
+    "installer":  "https://github.com/sndbailey/workstation-setup-manager-updates/releases/download/v5.1-build-1.4/WSM-Setup-5.1-Build-1.4.exe",
+    "sha256":  "46FF806EB1D68524850052D5B2AF7D9CBB1D3CCB0D225B91F4E5DB59C6CD8DA4",
+    "notes":  "WSM 5.1 Build 1.4 adds Open Microsoft Security Info before cleanup and verifies installer SHA-256 without Get-FileHash.",
+    "tag":  "v5.1-build-1.4"
 }
