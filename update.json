@@ -1,8 +1,8 @@
 {
   "version": "5.1",
-  "build": "1.1",
-  "installer": "https://github.com/sndbailey/workstation-setup-manager-updates/releases/download/v5.1-build-1.1/WSM-Setup-5.1-Build-1.1.exe",
-  "sha256": "E29FE5DEE2EA1582A8A8E2826DB5F9801F042F864D3EE31E6EA7A93ADE86B9BE",
-  "notes": "WSM 5.1 Build 1.1 fixes Dell Command Configure installation on fresh Windows systems by forcing the winget community source, accepting source/package agreements non-interactively, verifying cctk.exe after install, and making required Dell BIOS read-back part of the final cleanup gate. Wake-on-LAN, AC Recovery, and supported Deep Sleep settings must verify before deployment completion; unsupported Fast Boot remains non-blocking. Build 1.0 Dell Command Update reliability and AD-domain Microsoft 365 behavior are retained.",
-  "tag": "v5.1-build-1.1"
+  "build": "1.2",
+  "installer": "https://github.com/sndbailey/workstation-setup-manager-updates/releases/download/v5.1-build-1.2/WSM-Setup-5.1-Build-1.2.exe",
+  "sha256": "58F7C7B8DFD1116AFB0BE8F844C65B353591353ECBF899E4F34ECD020AE71970",
+  "notes": "WSM 5.1 Build 1.2 handles CCTK code 42 for AC Recovery and Deep Sleep as reported exceptions, preserves required verification, retries failed final cleanup, and saves deployment reports outside the staged deployment folder.",
+  "tag": "v5.1-build-1.2"
 }
